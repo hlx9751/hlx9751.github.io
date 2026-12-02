@@ -77,3 +77,21 @@ projects:
       - title: Journals, Documents, Assets
         start_date: "2026-10-22"
         status: finished
+
+  - name: 3rd project - Basak-Miranda Algorithm
+    category: ISQCMC
+    start_date: "2026-11-29"
+    status: finished
+    subtasks:
+      - title: Study from Gemini Lab handbook
+        start_date: "2026-11-12"
+        status: finished
+      - title: Experiment file and record
+        start_date: "2026-11-19"
+        status: finished
+      - title: Artistic practice project
+        start_date: "2026-11-19"
+        status: finished
+      - title: Journals, Documents, Assets
+        start_date: "2026-11-26"
+        status: finished
